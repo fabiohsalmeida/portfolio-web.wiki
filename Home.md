@@ -1,0 +1,1 @@
+All the documentation about the project will be created on the API repository, [click here](https://github.com/fabiohsalmeida/portfolio-api) to view it.
